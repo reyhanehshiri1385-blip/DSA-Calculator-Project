@@ -1,5 +1,5 @@
 package org.shiri;
-// ریحانه شیری/ پروژه ساختمان داده و الگوریتم ها
+// ریحانه شیری/ پروژه ماشین حساب در ساختمان داده و الگوریتم ها
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {

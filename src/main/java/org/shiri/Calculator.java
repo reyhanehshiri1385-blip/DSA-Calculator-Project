@@ -1,4 +1,4 @@
-// ریحانه شیری / پروژه ماشین حساب ساختمان داده و الگوریتم ها
+// ریحانه شیری / پروژه ماشین حساب در ساختمان داده و الگوریتم ها
 package org.shiri;
 public class Calculator{
     // Define precedence of operators
